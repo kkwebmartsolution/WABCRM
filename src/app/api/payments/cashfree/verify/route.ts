@@ -112,10 +112,10 @@ export async function GET(request: Request) {
 
 Details:
 
-* Name: ${updatedVars.name}
-* Phone: ${updatedVars.phone}
-* Date: ${updatedVars.date}
-* Time: ${updatedVars.time}
+* Name: ${String(currentVars.name ?? '')}
+* Phone: ${String(currentVars.phone ?? '')}
+* Date: ${String(currentVars.date ?? '')}
+* Time: ${String(currentVars.time ?? '')}
 * Payment Status: Paid ₹1
 * Booking Status: Confirmed`;
 
